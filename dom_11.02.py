@@ -2,10 +2,10 @@ import math
 
 
 print("Our tasks:\n"
-      "1 - formulas"
-      "2 - credit"
-      "3 - interstellar"
-      "4 - speeding")
+      "1 - formulas\n"
+      "2 - credit\n"
+      "3 - interstellar\n"
+      "4 - speeding\n")
 
 
 chosen_task = input("Choose task number: ")
